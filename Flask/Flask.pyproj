@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>88ebeea5-aab3-4e08-b8bf-950161a1c210</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <ProjectTypeGuids>{789894c7-04a9-4a11-a6b5-3f4435165112};{1b580a1a-fdb3-4b32-83e1-6407eb2722e6};{349c5851-65df-11da-9384-00065b846f21};{888888a0-9f3d-457c-b088-3a5042f75d52}</ProjectTypeGuids>
+    <StartupFile>runserver.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <LaunchProvider>Web launcher</LaunchProvider>
+    <WebBrowserUrl>http://localhost</WebBrowserUrl>
+    <OutputPath>.</OutputPath>
+    <SuppressCollectPythonCloudServiceFiles>true</SuppressCollectPythonCloudServiceFiles>
+    <Name>Flask</Name>
+    <RootNamespace>Flask</RootNamespace>
+    <InterpreterId>MSBuild|env|$(MSBuildProjectFullPath)</InterpreterId>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Flask\ai\integrations\base.py" />
+    <Compile Include="Flask\ai\models\base.py" />
+    <Compile Include="Flask\ai\pipelines\base.py" />
+    <Compile Include="Flask\ai\vectorstores\base.py" />
+    <Compile Include="Flask\config\config.py" />
+    <Compile Include="Flask\admin\routes.py" />
+    <Compile Include="Flask\ai\chat_assistants\base_assistant.py" />
+    <Compile Include="Flask\ai\config.py" />
+    <Compile Include="Flask\ai\__init__.py" />
+    <Compile Include="Flask\api\auth.py" />
+    <Compile Include="Flask\api\routes.py" />
+    <Compile Include="Flask\api\__init__.py" />
+    <Compile Include="Flask\auth\forms.py" />
+    <Compile Include="Flask\auth\models.py" />
+    <Compile Include="Flask\auth\oauth.py" />
+    <Compile Include="Flask\auth\routes.py" />
+    <Compile Include="Flask\auth\__init__.py" />
+    <Compile Include="Flask\database\migrations\__init__.py" />
+    <Compile Include="Flask\database\models\__init__.py" />
+    <Compile Include="Flask\errors\handlers.py" />
+    <Compile Include="Flask\llm\chains\base.py" />
+    <Compile Include="Flask\llm\embeddings\base.py" />
+    <Compile Include="Flask\llm\prompts\base.py" />
+    <Compile Include="Flask\llm\__init__.py" />
+    <Compile Include="Flask\logs\__init__.py" />
+    <Compile Include="Flask\ml\evaluation\base.py" />
+    <Compile Include="Flask\ml\inference\base.py" />
+    <Compile Include="Flask\ml\training\base.py" />
+    <Compile Include="Flask\ml\__init__.py" />
+    <Compile Include="Flask\utils\helpers.py" />
+    <Compile Include="Flask\utils\upload.py" />
+    <Compile Include="Flask\utils\__init__.py" />
+    <Compile Include="Flask\wsgi\app.py" />
+    <Compile Include="Flask\wsgi\wsgi.py" />
+    <Compile Include="Flask\wsgi\__init__.py" />
+    <Compile Include="runserver.py" />
+    <Compile Include="Flask\__init__.py" />
+    <Compile Include="Flask\views.py" />
+    <Compile Include="tests\conftest.py" />
+    <Compile Include="tests\test_auth.py" />
+    <Compile Include="tests\test_main.py" />
+    <Compile Include="tests\__init__.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Flask\" />
+    <Folder Include="Flask\admin\" />
+    <Folder Include="Flask\ai\chat_assistants\" />
+    <Folder Include="Flask\ai\integrations\" />
+    <Folder Include="Flask\ai\models\" />
+    <Folder Include="Flask\ai\vectorstores\" />
+    <Folder Include="Flask\ai\pipelines\" />
+    <Folder Include="Flask\api\" />
+    <Folder Include="Flask\auth\" />
+    <Folder Include="Flask\database\migrations\" />
+    <Folder Include="Flask\database\models\" />
+    <Folder Include="Flask\database\scripts\" />
+    <Folder Include="Flask\errors\" />
+    <Folder Include="Flask\ai\" />
+    <Folder Include="Flask\config\" />
+    <Folder Include="Flask\database\" />
+    <Folder Include="Flask\llm\" />
+    <Folder Include="Flask\llm\chains\" />
+    <Folder Include="Flask\llm\embeddings\" />
+    <Folder Include="Flask\llm\prompts\" />
+    <Folder Include="Flask\logs\" />
+    <Folder Include="Flask\ml\" />
+    <Folder Include="Flask\ml\evaluation\" />
+    <Folder Include="Flask\ml\inference\" />
+    <Folder Include="Flask\ml\training\" />
+    <Folder Include="Flask\wsgi\" />
+    <Folder Include="Flask\static\" />
+    <Folder Include="Flask\static\content\" />
+    <Folder Include="Flask\static\fonts\" />
+    <Folder Include="Flask\static\scripts\" />
+    <Folder Include="Flask\templates\" />
+    <Folder Include="Flask\templates\admin\" />
+    <Folder Include="Flask\templates\auth\" />
+    <Folder Include="Flask\templates\email\" />
+    <Folder Include="Flask\templates\main\" />
+    <Folder Include="Flask\utils\" />
+    <Folder Include="tests\" />
+    <Folder Include="tests\integration\" />
+    <Folder Include="tests\unit\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="apache_config.conf" />
+    <Content Include="Flask\database\scripts\scripts.js" />
+    <Content Include="Flask\templates\admin\dashboard.html" />
+    <Content Include="Flask\templates\auth\login.html" />
+    <Content Include="Flask\templates\auth\register.html" />
+    <Content Include="Flask\templates\auth\reset_password_request.html" />
+    <Content Include="Flask\templates\email\reset_password.html" />
+    <Content Include="Flask\templates\main\profile.html" />
+    <Content Include="ReadMe.md" />
+    <Content Include="requirements.txt" />
+    <Content Include="Flask\static\content\bootstrap.css" />
+    <Content Include="Flask\static\content\bootstrap.min.css" />
+    <Content Include="Flask\static\content\site.css" />
+    <Content Include="Flask\static\fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="Flask\static\fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="Flask\static\fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="Flask\static\fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="Flask\static\scripts\bootstrap.js" />
+    <Content Include="Flask\static\scripts\bootstrap.min.js" />
+    <Content Include="Flask\static\scripts\jquery-1.10.2.intellisense.js" />
+    <Content Include="Flask\static\scripts\jquery-1.10.2.js" />
+    <Content Include="Flask\static\scripts\jquery-1.10.2.min.js" />
+    <Content Include="Flask\static\scripts\jquery-1.10.2.min.map" />
+    <Content Include="Flask\static\scripts\jquery.validate-vsdoc.js" />
+    <Content Include="Flask\static\scripts\jquery.validate.js" />
+    <Content Include="Flask\static\scripts\jquery.validate.min.js" />
+    <Content Include="Flask\static\scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="Flask\static\scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="Flask\static\scripts\modernizr-2.6.2.js" />
+    <Content Include="Flask\static\scripts\respond.js" />
+    <Content Include="Flask\static\scripts\respond.min.js" />
+    <Content Include="Flask\static\scripts\_references.js" />
+    <Content Include="Flask\templates\main\about.html" />
+    <Content Include="Flask\templates\main\contact.html" />
+    <Content Include="Flask\templates\index.html" />
+    <Content Include="Flask\templates\layout.html" />
+    <Content Include="uwsgi.ini" />
+  </ItemGroup>
+  <ItemGroup>
+    <Interpreter Include="env\">
+      <Id>env</Id>
+      <Version>3.13</Version>
+      <Description>env (Python 3.13 (64-bit))</Description>
+      <InterpreterPath>Scripts\python.exe</InterpreterPath>
+      <WindowsInterpreterPath>Scripts\pythonw.exe</WindowsInterpreterPath>
+      <PathEnvironmentVariable>PYTHONPATH</PathEnvironmentVariable>
+      <Architecture>X64</Architecture>
+    </Interpreter>
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.Web.targets" />
+  <!-- Specify pre- and post-build commands in the BeforeBuild and 
+       AfterBuild targets below. -->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <AutoAssignPort>True</AutoAssignPort>
+          <UseCustomServer>True</UseCustomServer>
+          <CustomServerUrl>http://localhost</CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}" User="">
+        <WebProjectProperties>
+          <StartPageUrl>
+          </StartPageUrl>
+          <StartAction>CurrentPage</StartAction>
+          <AspNetDebugging>True</AspNetDebugging>
+          <SilverlightDebugging>False</SilverlightDebugging>
+          <NativeDebugging>False</NativeDebugging>
+          <SQLDebugging>False</SQLDebugging>
+          <ExternalProgram>
+          </ExternalProgram>
+          <StartExternalURL>
+          </StartExternalURL>
+          <StartCmdLineArguments>
+          </StartCmdLineArguments>
+          <StartWorkingDirectory>
+          </StartWorkingDirectory>
+          <EnableENC>False</EnableENC>
+          <AlwaysStartWebServerOnDebug>False</AlwaysStartWebServerOnDebug>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
